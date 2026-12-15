@@ -95,7 +95,8 @@ a {
 .transport-hero {
     min-height: 550px;
     background:
-url("Lugares hermosos en la República Dominicana _ Descubre la República Dominicana_files/IMAGEN/transporte-principal.jpg")         center/cover no-repeat;
+        url("IMAGEN/transporte-principal.jpg")
+        center/cover no-repeat;
     position: relative;
     display: flex;
     align-items: center;
@@ -439,7 +440,8 @@ url("Lugares hermosos en la República Dominicana _ Descubre la República Domin
     padding: 85px 7%;
     background:
         linear-gradient(rgba(8,49,39,0.85), rgba(8,49,39,0.85)),
-url("Lugares hermosos en la República Dominicana _ Descubre la República Dominicana_files/IMAGEN/transporte-banner.jpg")         center/cover no-repeat;
+        url("IMAGEN/transporte-banner.jpg")
+        center/cover no-repeat;
     text-align: center;
 }
 
