@@ -1,0 +1,578 @@
+/* CSS Document */
+
+
+/* ==========================================
+   GENERAL SETTINGS
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263b38;
+    background: #ffffff;
+    line-height: 1.7;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.transport-header {
+    width: 100%;
+    background: #ffffff;
+    padding: 18px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.07);
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: 800;
+    color: #145c48;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #d49b42;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.navbar a {
+    color: #354a44;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #d49b42;
+}
+
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.transport-hero {
+    min-height: 550px;
+    background:
+url("Lugares hermosos en la República Dominicana _ Descubre la República Dominicana_files/IMAGEN/transporte-principal.jpg")         center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(5,35,29,0.88),
+        rgba(5,35,29,0.48)
+    );
+}
+
+.hero-content {
+    position: relative;
+    max-width: 750px;
+    color: white;
+}
+
+.hero-label,
+.section-label {
+    display: inline-block;
+    color: #d9a94d;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 14px;
+}
+
+.hero-content h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.13;
+    margin-bottom: 22px;
+}
+
+.hero-content p {
+    max-width: 650px;
+    font-size: 16px;
+    color: #edf3ef;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #d49b42;
+    color: #ffffff;
+    padding: 13px 27px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #b67c29;
+    transform: translateY(-3px);
+}
+
+
+/* ==========================================
+   INTRODUCTION
+========================================== */
+
+.intro-section {
+    padding: 85px 7%;
+    background: #ffffff;
+}
+
+.intro-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.intro-text h2 {
+    color: #164e3e;
+    font-size: 34px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.intro-text p {
+    font-size: 14px;
+    color: #65716d;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+.intro-image {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.intro-image img {
+    height: 100%;
+    transition: transform 0.5s;
+}
+
+.intro-image:hover img {
+    transform: scale(1.05);
+}
+
+
+/* ==========================================
+   TRANSPORTATION CARDS
+========================================== */
+
+.transport-section {
+    padding: 85px 7%;
+    background: #f5f8f6;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    color: #164e3e;
+    margin-bottom: 12px;
+}
+
+.section-heading p {
+    color: #6a7772;
+    font-size: 14px;
+}
+
+.transport-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.transport-card {
+    background: #ffffff;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 7px 25px rgba(0,0,0,0.06);
+    transition: transform 0.35s, box-shadow 0.35s;
+}
+
+.transport-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.card-image {
+    height: 215px;
+    overflow: hidden;
+}
+
+.card-image img {
+    height: 100%;
+    transition: transform 0.5s;
+}
+
+.transport-card:hover .card-image img {
+    transform: scale(1.07);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-number {
+    color: #d49b42;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.card-content h3 {
+    font-size: 21px;
+    color: #164e3e;
+    margin: 8px 0 12px;
+}
+
+.card-content p {
+    color: #697670;
+    font-size: 13px;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.card-content h4 {
+    color: #245c4a;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card-content ul {
+    padding-left: 19px;
+}
+
+.card-content li {
+    font-size: 12px;
+    color: #68756f;
+    margin-bottom: 8px;
+}
+
+
+/* ==========================================
+   HOW TO TRAVEL
+========================================== */
+
+.how-section {
+    padding: 90px 7%;
+    background: #ffffff;
+}
+
+.how-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.how-image {
+    height: 520px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.how-image img {
+    height: 100%;
+}
+
+.how-content h2 {
+    font-size: 34px;
+    color: #164e3e;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+
+.how-content > p {
+    color: #68756f;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.step-item {
+    display: flex;
+    gap: 18px;
+    margin-bottom: 22px;
+    align-items: flex-start;
+}
+
+.step-item > span {
+    min-width: 43px;
+    height: 43px;
+    background: #eaf3ee;
+    color: #176148;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.step-item h3 {
+    font-size: 16px;
+    color: #245c4a;
+    margin-bottom: 3px;
+}
+
+.step-item p {
+    font-size: 13px;
+    color: #718079;
+}
+
+
+/* ==========================================
+   TOURIST TIPS
+========================================== */
+
+.tips-section {
+    padding: 85px 7%;
+    background: #f5f8f6;
+}
+
+.tips-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.tip-card {
+    background: white;
+    padding: 28px 22px;
+    border-radius: 12px;
+    border-bottom: 3px solid #d49b42;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-6px);
+}
+
+.tip-card span {
+    font-size: 13px;
+    font-weight: 800;
+    color: #d49b42;
+}
+
+.tip-card h3 {
+    font-size: 17px;
+    color: #164e3e;
+    margin: 12px 0;
+}
+
+.tip-card p {
+    font-size: 13px;
+    color: #6c7973;
+}
+
+
+/* ==========================================
+   FINAL BANNER
+========================================== */
+
+.transport-banner {
+    padding: 85px 7%;
+    background:
+        linear-gradient(rgba(8,49,39,0.85), rgba(8,49,39,0.85)),
+url("Lugares hermosos en la República Dominicana _ Descubre la República Dominicana_files/IMAGEN/transporte-banner.jpg")         center/cover no-repeat;
+    text-align: center;
+}
+
+.banner-content {
+    max-width: 750px;
+    margin: auto;
+    color: white;
+}
+
+.banner-content h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.banner-content p {
+    font-size: 14px;
+    color: #e5eee9;
+    margin-bottom: 25px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.transport-footer {
+    background: #103d32;
+    padding: 40px 7%;
+    text-align: center;
+    color: white;
+}
+
+.transport-footer h3 {
+    font-size: 19px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.transport-footer p {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    color: #d5e3dc;
+    font-size: 13px;
+}
+
+.transport-footer span {
+    color: #b9c9c1;
+    font-size: 11px;
+}
+
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .transport-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-container,
+    .how-container {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .transport-header {
+        padding: 15px 5%;
+    }
+
+    .header-container {
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .transport-hero {
+        min-height: 480px;
+        padding: 60px 7%;
+    }
+
+    .intro-container,
+    .how-container {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-image {
+        height: 300px;
+    }
+
+    .how-image {
+        height: 330px;
+    }
+
+    .transport-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tips-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .section-heading h2,
+    .how-content h2 {
+        font-size: 28px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 35px;
+    }
+
+    .transport-footer {
+        padding: 35px 5%;
+    }
+
+}
