@@ -1,0 +1,578 @@
+
+@charset "utf-8";
+
+/* ==========================================
+   1. CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f7f9f7;
+    color: #34443c;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==========================================
+   2. ENCABEZADO
+========================================== */
+
+#encabezado {
+    width: 100%;
+    background: #ffffff;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+
+/* ==========================================
+   3. BANNER PRINCIPAL
+========================================== */
+
+.hero-banner {
+    width: 100%;
+    height: 290px;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 50%;
+    transition: transform 0.7s ease;
+}
+
+.hero-banner:hover img {
+    transform: scale(1.03);
+}
+
+
+/* ==========================================
+   4. MENÚ DE NAVEGACIÓN
+========================================== */
+
+.menu {
+    width: 100%;
+    min-height: 65px;
+    padding: 12px 6%;
+    background: #145c48;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px 45px;
+}
+
+.menu a {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.menu a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -7px;
+    background: #e6b653;
+    transition: width 0.3s ease;
+}
+
+.menu a:hover {
+    color: #e6b653;
+}
+
+.menu a:hover::after {
+    width: 100%;
+}
+
+
+/* ==========================================
+   5. CARRUSEL PRINCIPAL
+========================================== */
+
+#inicio {
+    width: 100%;
+}
+
+#miCarrusel {
+    width: 100%;
+    height: 440px;
+    overflow: hidden;
+    position: relative;
+    background: #dce9e2;
+}
+
+.carousel-inner {
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-item {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* ==========================================
+   6. INTRODUCCIÓN
+========================================== */
+
+.content {
+    width: 100%;
+    padding: 55px 7%;
+    background: #ffffff;
+}
+
+.contenido-texto {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+.contenido-texto h1,
+.content h1 {
+    color: #145c48;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.subtitle {
+    color: #b48735;
+    font-size: 17px;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.contenido-texto > p,
+.content p {
+    color: #66756d;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+
+/* ==========================================
+   7. BOTÓN PRINCIPAL
+========================================== */
+
+.text-align-center {
+    text-align: center;
+    margin-top: 28px;
+}
+
+.btn-reserva {
+    display: inline-block;
+    padding: 13px 32px;
+
+    background: #145c48;
+    color: #ffffff;
+
+    border: 2px solid #145c48;
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    box-shadow: 0 5px 15px rgba(20,92,72,0.15);
+    transition: all 0.3s ease;
+}
+
+.btn-reserva:hover {
+    background: #d49b42;
+    border-color: #d49b42;
+    color: #ffffff;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+/* ==========================================
+   8. CATÁLOGO DE IMÁGENES
+========================================== */
+
+.catalogo {
+    width: 100%;
+    max-width: 1250px;
+    margin: 10px auto 55px;
+    padding: 15px 25px;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.caja {
+    width: 100%;
+    height: 215px;
+    overflow: hidden;
+    position: relative;
+
+    border-radius: 10px;
+    background: #e8efeb;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.caja img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.caja:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.caja:hover img {
+    transform: scale(1.08);
+}
+
+
+/* ==========================================
+   9. SECCIÓN DE SERVICIOS
+========================================== */
+
+#servicios {
+    background: #f2f7f3;
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+#servicios h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#servicios > p {
+    max-width: 850px;
+    margin: 0 auto 25px;
+}
+
+
+/* ==========================================
+   10. TARJETAS DE SERVICIOS
+========================================== */
+
+.cards-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    min-height: 205px;
+    padding: 30px 25px;
+
+    background: #ffffff;
+    border-radius: 11px;
+    border-bottom: 4px solid #d49b42;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.11);
+}
+
+.card h3 {
+    color: #145c48;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #687870;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* ==========================================
+   11. VENTAJAS
+========================================== */
+
+#ventajas {
+    background: #ffffff;
+    padding-top: 55px;
+    padding-bottom: 65px;
+}
+
+#ventajas h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#ventajas ul {
+    max-width: 950px;
+    margin: auto;
+    padding: 25px 35px;
+
+    background: #f5f8f5;
+    border-left: 4px solid #d49b42;
+    border-radius: 9px;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+}
+
+#ventajas li {
+    color: #52645b;
+    font-size: 14px;
+    line-height: 1.8;
+
+    padding: 10px 5px;
+    margin-bottom: 5px;
+}
+
+#ventajas li strong {
+    color: #145c48;
+}
+
+
+/* ==========================================
+   12. PIE DE PÁGINA
+========================================== */
+
+footer {
+    width: 100%;
+    padding: 50px 7% 22px;
+
+    background: #103e32;
+    color: #ffffff;
+
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+}
+
+footer img {
+    width: 100%;
+    max-width: 340px;
+    height: 175px;
+
+    object-fit: cover;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+footer h3 {
+    color: #e6b653;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #d5e1db;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+    max-width: 650px;
+}
+
+footer a {
+    display: block;
+    width: fit-content;
+
+    color: #e1e9e4;
+    font-size: 13px;
+    margin-bottom: 12px;
+
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #e6b653;
+}
+
+footer > div:last-child {
+    grid-column: 1 / -1;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    text-align: center;
+}
+
+
+/* ==========================================
+   13. TABLETS
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    .hero-banner {
+        height: 250px;
+    }
+
+    #miCarrusel {
+        height: 360px;
+    }
+
+    .catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* ==========================================
+   14. DISPOSITIVOS MÓVILES
+========================================== */
+
+@media screen and (max-width: 600px) {
+
+    .hero-banner {
+        height: 200px;
+    }
+
+    .menu {
+        gap: 12px 20px;
+        padding: 15px 10px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+
+    #miCarrusel {
+        height: 250px;
+    }
+
+    .content {
+        padding: 35px 5%;
+    }
+
+    .contenido-texto {
+        padding: 35px 15px;
+    }
+
+    .contenido-texto h1,
+    .content h1 {
+        font-size: 25px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    .contenido-texto > p,
+    .content p {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .catalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 12px;
+        margin-bottom: 35px;
+    }
+
+    .caja {
+        height: 155px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .card {
+        min-height: auto;
+        padding: 25px 20px;
+    }
+
+    #ventajas ul {
+        padding: 20px 23px;
+    }
+
+    #ventajas li {
+        font-size: 13px;
+    }
+
+    footer {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 35px 7% 20px;
+    }
+
+    footer > div:last-child {
+        grid-column: 1;
+    }
+
+}
+
+
+/* ==========================================
+   15. PANTALLAS MUY PEQUEÑAS
+========================================== */
+
+@media screen and (max-width: 380px) {
+
+    .catalogo {
+        grid-template-columns: 1fr;
+    }
+
+    .caja {
+        height: 190px;
+    }
+
+    .menu {
+        gap: 10px 15px;
+    }
+
+}
